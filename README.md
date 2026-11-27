@@ -2,7 +2,7 @@
 
 Final-year Master's student in **Business Analytics** at the Mediterranean School of Business (Tunis). I clean and analyse data with SQL, Python and R, and build dashboards that answer business questions.
 
-**Looking for:** an end-of-studies internship (PFE) as a Business or Data Analyst.
+**Looking for:** an end-of-studies internship (PFE) in 2027, as a Business or Data Analyst.
 
 ---
 
@@ -24,4 +24,4 @@ Final-year Master's student in **Business Analytics** at the Mediterranean Schoo
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/abdelaziz-dhouib) · abdelaziz.dhouib@msb.tn
+[LinkedIn](https://www.linkedin.com/in/abdelaziz-dhouib) · abdelazizdhouib896@gmail.com
